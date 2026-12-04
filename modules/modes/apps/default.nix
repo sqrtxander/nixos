@@ -23,7 +23,10 @@
         chromium
         gimp
         imv
+        inkscape
+        kdePackages.kdenlive
         libreoffice
+        xournalpp
         zathura
       ])
       ++ (with unfreePkgs; [
