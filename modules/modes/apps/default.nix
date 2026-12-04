@@ -31,5 +31,6 @@
         insync
         slack
       ]);
+    services.zerotierone.enable = true;
   });
 }

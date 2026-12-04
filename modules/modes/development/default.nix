@@ -16,6 +16,8 @@
     environment.systemPackages = with pkgs;
       [
         alejandra
+        docker
+        docker-compose
         ffmpeg
         htop
         jq
