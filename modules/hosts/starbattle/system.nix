@@ -20,16 +20,12 @@
 
     networking.hostName = "starbattle";
 
-    security.pam.services.greetd.fprintAuth = false;
+    security.pam.services.login.fprintAuth = false;
     services.greetd = {
       enable = true;
       settings = {
         default_session = {
-          command = ''
-            ${pkgs.tuigreet}/bin/tuigreet \
-            --cmd ${self'.packages.niri}/bin/niri-session \
-            --time
-          '';
+          command = "${pkgs.tuigreet}/bin/tuigreet --cmd ${self'.packages.niri}/bin/niri-session --time";
           user = "greeter";
         };
       };
