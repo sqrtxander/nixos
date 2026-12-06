@@ -7,7 +7,7 @@
     environment.systemPackages =
       (with pkgs; [
         anki
-        zotero
+        # zotero
       ])
       ++ (with unfreePkgs; [
         zoom-us
