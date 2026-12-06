@@ -16,8 +16,6 @@
     environment.systemPackages = with pkgs;
       [
         alejandra
-        docker
-        docker-compose
         ffmpeg
         htop
         jq
@@ -25,5 +23,6 @@
         tree
       ]
       ++ (with unfreePkgs; [typst]);
+    virtualisation.docker.enable = true;
   });
 }
